@@ -1,0 +1,149 @@
+@charset "UTF-8";
+/* RESET */
+/* RESET */
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:'Segoe UI', sans-serif;
+}
+
+/* BODY BACKGROUND */
+body{
+ background: linear-gradient(135deg,#ff6a00,#ee0979,#3b82f6);
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+}
+
+/* MAIN CARD */
+.box{
+ width:90%;
+ max-width:420px;
+ padding:25px;
+ border-radius:20px;
+
+ background: rgba(255,255,255,0.15);
+ backdrop-filter: blur(20px);
+
+ box-shadow:0px 10px 40px rgba(0,0,0,0.4);
+
+ color:white;
+}
+
+/* HEADINGS */
+h2{
+ text-align:center;
+ margin-bottom:15px;
+ font-weight:700;
+}
+
+h3{
+ margin:15px 0 8px;
+}
+
+/* INPUT FIELDS */
+input{
+ width:100%;
+ padding:14px;
+ border:none;
+ border-radius:12px;
+ margin:10px 0;
+
+ background: rgba(255,255,255,0.25);
+ color:white;
+ font-size:15px;
+}
+
+input::placeholder{
+ color:#eee;
+}
+
+/* BUTTON BASE */
+button{
+ width:100%;
+ padding:14px;
+ border:none;
+ border-radius:14px;
+ margin-top:10px;
+ font-size:16px;
+ font-weight:bold;
+ color:white;
+ cursor:pointer;
+ transition:0.3s;
+}
+
+/* DEPOSIT BUTTON */
+button{
+ background: linear-gradient(90deg,#22c55e,#4ade80);
+}
+
+/* TRANSFER BUTTON */
+form[action="transfer"] button{
+ background: linear-gradient(90deg,#3b82f6,#60a5fa);
+}
+
+/* HISTORY BUTTON */
+a[href="history"] button{
+ background: linear-gradient(90deg,#f59e0b,#fbbf24);
+}
+
+/* LOGOUT BUTTON */
+a[href="logout"] button{
+ background: linear-gradient(90deg,#ef4444,#f87171);
+}
+
+/* BUTTON HOVER */
+button:hover{
+ transform: translateY(-2px);
+ box-shadow:0px 8px 20px rgba(0,0,0,0.4);
+}
+
+/* TABLE */
+table{
+ width:100%;
+ margin-top:15px;
+ border-collapse:collapse;
+}
+
+table th{
+ background: rgba(0,0,0,0.3);
+ padding:10px;
+}
+
+table td{
+ padding:10px;
+ background: rgba(255,255,255,0.15);
+}
+
+/* MOBILE */
+@media(max-width:600px){
+
+ body{
+  padding:20px;
+ }
+
+ .box{
+  padding:20px;
+ }
+
+ h2{
+  font-size:22px;
+ }
+
+}
+
+/* TABLET */
+@media(min-width:601px) and (max-width:1024px){
+ .box{
+  max-width:550px;
+ }
+}
+
+/* LAPTOP */
+@media(min-width:1025px){
+ .box{
+  max-width:500px;
+ }
+}
